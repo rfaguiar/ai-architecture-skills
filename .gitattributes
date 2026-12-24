@@ -1,0 +1,3 @@
+# Eval fixtures store sha256 hashes of their own files: keep bytes identical on every OS.
+* text=auto eol=lf
+*.sh text eol=lf

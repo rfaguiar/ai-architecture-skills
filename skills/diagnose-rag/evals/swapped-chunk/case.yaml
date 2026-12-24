@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: swapped-chunk
+expected_outcome: |
+  Finds the ascending sort, in search.py, on a score where higher is better.
+context:
+  scaffold_script: place-files.sh

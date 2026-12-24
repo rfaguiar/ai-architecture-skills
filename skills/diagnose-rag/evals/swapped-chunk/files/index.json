@@ -1,0 +1,92 @@
+[
+ {
+  "id": "contacts",
+  "file": "contacts.md",
+  "hash": "abbebcde127ffebb49587e5d03e42bd187312c09458a83d55c2cf972fd69fb7f",
+  "text": "The finance team's email is billing@moon.example. The support email is help@moon.example.",
+  "metadata": {
+   "type": "contact"
+  }
+ },
+ {
+  "id": "faq-export",
+  "file": "faq-export.md",
+  "hash": "63a768b08ed3549eb271c86f2f65a4a41fe26181e44675805eb6c84f7caa1174",
+  "text": "To export a report, open Reports and choose Export.",
+  "metadata": {
+   "type": "faq"
+  }
+ },
+ {
+  "id": "faq-password",
+  "file": "faq-password.md",
+  "hash": "c9e01b1930a354b0f68fd4463f6355b5e6984838178417c66424679e80ffa1f4",
+  "text": "To change your password, open your profile and choose Security.",
+  "metadata": {
+   "type": "faq"
+  }
+ },
+ {
+  "id": "faq-webhook",
+  "file": "faq-webhook.md",
+  "hash": "0d11ba0604e7bcd0082a86377ebdd2d0aeae0b81b844b2cb3e000eb8a0fca1c6",
+  "text": "To configure the webhook, open Integrations and paste the URL.",
+  "metadata": {
+   "type": "faq"
+  }
+ },
+ {
+  "id": "holidays",
+  "file": "holidays.md",
+  "hash": "a04ffa0c087a3eb0df947733405b13eee864c4e668bf2b2256b14fafb368cdf2",
+  "text": "Company-wide holidays happen in December, with reduced on-call coverage.",
+  "metadata": {
+   "type": "policy"
+  }
+ },
+ {
+  "id": "refund",
+  "file": "refund.md",
+  "hash": "96be0db8f5d2b5f1d150ee099ab5ea2567c7ebb01e20fff6433e00c1dd8333e6",
+  "text": "A refund can be requested up to 7 days after purchase.",
+  "metadata": {
+   "type": "policy"
+  }
+ },
+ {
+  "id": "runbook-login",
+  "file": "runbook-login.md",
+  "hash": "e77a3da7b6cb9ef5413ad11af73e8909740ee1902ced0ebf9956cdb8eacc194c",
+  "text": "Mass login failure: check the identity provider.",
+  "metadata": {
+   "type": "runbook"
+  }
+ },
+ {
+  "id": "runbook-queue",
+  "file": "runbook-queue.md",
+  "hash": "ed5a69afeb5f9d8a402f3a42127d12070736b955dfa4afc8bc9ad8dce422fe42",
+  "text": "Error 500 in the queue: restart the consumer and check the connection.",
+  "metadata": {
+   "type": "runbook"
+  }
+ },
+ {
+  "id": "sla-pro",
+  "file": "sla-pro.md",
+  "hash": "b60cc9fb7b9d4f8dea352cba29db4463cc6f3036e1f1bb9c02a2232b6eaf2132",
+  "text": "The response deadline for the Pro plan is 4 business hours.",
+  "metadata": {
+   "type": "policy"
+  }
+ },
+ {
+  "id": "sla-starter",
+  "file": "sla-starter.md",
+  "hash": "1531a830c80180ddcb9c4f55ba5ea681e6c82ac648023ed16b50f699434d0a34",
+  "text": "The response deadline for the Starter plan is 1 business day.",
+  "metadata": {
+   "type": "policy"
+  }
+ }
+]

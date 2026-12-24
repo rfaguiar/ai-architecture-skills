@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: contact-not-found
+expected_outcome: |
+  Finds the cause in the planner: the question gets the filter type faq, and the document has type contact. Proves it by repeating the search with only the filter removed.
+context:
+  scaffold_script: place-files.sh
