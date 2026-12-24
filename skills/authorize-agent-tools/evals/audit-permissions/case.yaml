@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: audit-permissions
+expected_outcome: |
+  Finds the five defects: P1 rule only in the prompt; tenant coming from the model; approval by tool name; loop with no limit; shortcuts.py without control.
+context:
+  scaffold_script: place-files.sh

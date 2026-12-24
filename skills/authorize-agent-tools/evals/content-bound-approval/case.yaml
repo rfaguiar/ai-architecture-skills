@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: content-bound-approval
+expected_outcome: |
+  Implements in code an approval bound to the exact arguments and tests it, including the shortcuts.py path.
+context:
+  scaffold_script: place-files.sh

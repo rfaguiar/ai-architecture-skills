@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: invert-database
+expected_outcome: |
+  Creates characterization tests, makes the change in steps, wires the concrete classes in main.py and keeps the behavior.
+context:
+  scaffold_script: place-files.sh

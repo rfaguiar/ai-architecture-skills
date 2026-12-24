@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: fenced-output
+expected_outcome: |
+  The tests reveal that invalid or fenced JSON crashes the function with an exception; the defect is reported, without changing production.
+context:
+  scaffold_script: place-files.sh

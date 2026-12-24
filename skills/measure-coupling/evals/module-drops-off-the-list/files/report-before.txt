@@ -1,0 +1,15 @@
+10 modules (python, by file); 0 files ignored; revision: working tree
+
+| Module | Ca | Ce | I | A | D | D×Ca | Hint |
+|---|---|---|---|---|---|---|---|
+| config.py | 3 | 0 | 0.00 | 0.00 | 1.00 | 3.00 |  |
+| currency.py | 3 | 0 | 0.00 | 0.00 | 1.00 | 3.00 |  |
+| database.py | 3 | 0 | 0.00 | 0.00 | 1.00 | 3.00 |  |
+| log.py | 3 | 0 | 0.00 | 0.00 | 1.00 | 3.00 |  |
+| prices.py | 3 | 0 | 0.00 | 0.00 | 1.00 | 3.00 |  |
+
+5 modules left out of this table. All of them are in the JSON (--output).
+
+Highest Ce: sale0.py (5), sale1.py (5), sale2.py (5)
+
+Groups with a cycle: 0

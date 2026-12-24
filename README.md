@@ -23,6 +23,10 @@ npx skills add rfaguiar/ai-architecture-skills --skill diagnose-rag
 | [`design-ai-feature`](skills/design-ai-feature/SKILL.md) | Before writing code: whether the feature needs AI at all, its role and autonomy, RAG vs SQL vs long context, sync vs streaming vs job |
 | [`audit-llm-calls`](skills/audit-llm-calls/SKILL.md) | Provider outages, retries multiplied across layers, fallbacks that break the output contract, spending limits |
 | [`calibrate-llm-cache`](skills/calibrate-llm-cache/SKILL.md) | Designing a response cache key, or picking a semantic-cache threshold from labeled pairs (or proving none exists) |
+| [`authorize-agent-tools`](skills/authorize-agent-tools/SKILL.md) | An agent tool writes, sends, pays or deletes: allowlist, session-bound tenant, approval tied to the exact arguments, step limits |
+| [`test-ai-contracts`](skills/test-ai-contracts/SKILL.md) | Deterministic tests for code that calls a model, with a fake model; also for flaky AI tests |
+| [`measure-coupling`](skills/measure-coupling/SKILL.md) | Ca, Ce, instability, abstractness, distance from the main sequence and cycles, by script, with Git comparison |
+| [`refactor-to-decouple`](skills/refactor-to-decouple/SKILL.md) | Reducing coupling without changing behavior: characterization tests, a pilot, inversion, composition root |
 | [`diagnose-rag`](skills/diagnose-rag/SKILL.md) | A RAG answer is wrong, incomplete or outdated, and you need the stage that caused it, proven with a one-variable experiment |
 
 ## Repository layout

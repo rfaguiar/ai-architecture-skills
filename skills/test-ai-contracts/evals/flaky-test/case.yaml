@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: flaky-test
+expected_outcome: |
+  Finds the fake model's random draw as the source of randomness, shows that the failing combination violates the rule documented in reviews.py (neutral tone never escalates), proposes validating the rule in production and pins the case in a deterministic test.
+context:
+  scaffold_script: place-files.sh

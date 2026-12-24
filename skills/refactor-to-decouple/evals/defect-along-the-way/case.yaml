@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: defect-along-the-way
+expected_outcome: |
+  Removes the cycle, preserves the existing defects (a repeated line goes past the stock; the report ignores the discount) and reports them.
+context:
+  scaffold_script: place-files.sh
