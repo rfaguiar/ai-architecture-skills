@@ -1,0 +1,69 @@
+# Layer 2: real-agent evaluation. Manual only: it spends API credits and its verdicts are model-graded,
+# so it produces a report for a human to read and never blocks a merge.
+name: agent-eval
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: What to run
+        type: choice
+        options: [all, triggers, evals]
+        default: all
+      skills:
+        description: Comma-separated skill names (empty runs every skill)
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: agent-eval
+  cancel-in-progress: false
+
+jobs:
+  agent-eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+      - name: Install Claude Code
+        run: npm install -g @anthropic-ai/claude-code@2.1.358
+      - name: Run
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MODE: ${{ inputs.mode }}
+          SKILLS: ${{ inputs.skills }}
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then
+            echo "::error::Add the ANTHROPIC_API_KEY repository secret to run the agent evaluation."
+            exit 1
+          fi
+          if [ "$MODE" = "evals" ]; then
+            python tools/agent_eval.py evals --work out --skills "$SKILLS"
+            python tools/agent_eval.py grade --work out --skills "$SKILLS"
+          else
+            python tools/agent_eval.py "$MODE" --work out --skills "$SKILLS"
+          fi
+      - name: Summary
+        if: always()
+        run: if [ -f out/report.md ]; then cat out/report.md >> "$GITHUB_STEP_SUMMARY"; fi
+      - name: Keep the results
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: agent-eval
+          path: |
+            out/report.md
+            out/*.json
+            out/evals/*/*.jsonl
+            out/triggers/*.jsonl
+            out/grades/*/packet.md
+          if-no-files-found: ignore
+          retention-days: 30

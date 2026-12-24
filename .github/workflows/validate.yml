@@ -55,6 +55,12 @@ jobs:
       - name: Every skill is discoverable by the skills CLI
         run: |
           expected=$(ls -d skills/*/ | wc -l)
-          out=$(npx -y skills@1.12.2 add . --list 2>&1)
+          out=$(NO_COLOR=1 npx -y skills@1.12.2 add . --list 2>&1 | sed 's/\x1b\[[0-9;]*m//g')
           echo "$out"
           echo "$out" | grep -q "Found ${expected} skills"
+      - name: The plugin marketplace manifest is valid
+        run: |
+          npm install -g @anthropic-ai/claude-code@2.1.358
+          claude plugin validate . --strict
+          listed=$(python3 -c "import json; print(len(json.load(open('.claude-plugin/marketplace.json'))['plugins'][0]['skills']))")
+          [ "$listed" = "$(ls -d skills/*/ | wc -l)" ] || { echo "::error::marketplace.json lists $listed skills"; exit 1; }

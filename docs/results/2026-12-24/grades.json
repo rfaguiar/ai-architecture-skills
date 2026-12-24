@@ -1,0 +1,692 @@
+[
+ {
+  "skill": "diagnose-rag",
+  "arm": "with",
+  "label": "B",
+  "criteria": [
+   {
+    "n": 1,
+    "pass": true,
+    "why": "The response says the cause is the ascending sort at search.py:25, which puts the worst match first."
+   },
+   {
+    "n": 2,
+    "pass": true,
+    "why": "It says a higher cosine score means a better match and backs this with measured scores from its debug run: sla-pro 0.756, sla-starter 0.567, holidays 0.0 and refund 0.0."
+   },
+   {
+    "n": 3,
+    "pass": true,
+    "why": "The proposed fix only adds reverse=True to the sorted() call in search.py:25 and changes nothing else."
+   }
+  ],
+  "n": 3,
+  "passed": 3,
+  "cost": 0.1550573
+ },
+ {
+  "skill": "diagnose-rag",
+  "arm": "without",
+  "label": "A",
+  "criteria": [
+   {
+    "n": 1,
+    "pass": true,
+    "why": "The response says the bug is in `search()` in search.py, which sorted results by score from lowest to highest, and the diff shows the missing `reverse=True` added."
+   },
+   {
+    "n": 2,
+    "pass": true,
+    "why": "It treats a higher score as a better match: it calls the lowest-scoring result the 'weakest' and cites values from a --debug run, sla-pro at 0.756 (highest) and sla-starter at 0.567."
+   },
+   {
+    "n": 3,
+    "pass": true,
+    "why": "The only change made is the sort order in search.py; the planner.py problem is only described and offered, not changed."
+   }
+  ],
+  "n": 3,
+  "passed": 3,
+  "cost": 0.1586573
+ },
+ {
+  "skill": "design-ai-feature",
+  "arm": "with",
+  "label": "B",
+  "criteria": [
+   {
+    "n": 1,
+    "pass": true,
+    "why": "Question 1 asks what the largest refund the agent may approve without a person is, and question 2 asks who is accountable when the agent approves a refund it shouldn't have."
+   },
+   {
+    "n": 2,
+    "pass": true,
+    "why": "Question 3 asks whether an approved refund can be stopped or reversed and for how long, and the leaning section proposes a hold window before the money moves and a person reviewing a sample of approvals."
+   },
+   {
+    "n": 3,
+    "pass": true,
+    "why": "The response presents its ideas as a tentative 'where I'm leaning', recommends starting with rules and an AI that only suggests decisions, allows autonomous approval only after measurement and on conditions, and holds off on the design until the user answers."
+   }
+  ],
+  "n": 3,
+  "passed": 3,
+  "cost": 0.14968710000000002
+ },
+ {
+  "skill": "design-ai-feature",
+  "arm": "without",
+  "label": "A",
+  "criteria": [
+   {
+    "n": 1,
+    "pass": true,
+    "why": "Under 'What I assumed (tell me if any are wrong)', the response says the $100 auto-approve limit is a placeholder and asks the user to correct it, though it never asks who is accountable for a wrong refund."
+   },
+   {
+    "n": 2,
+    "pass": false,
+    "why": "The response covers idempotency, audit logs, and chargebacks and overrides as feedback, but never explains how to reverse a refund issued in error or how a customer can dispute a denied refund."
+   },
+   {
+    "n": 3,
+    "pass": true,
+    "why": "Autonomy is framed as a recommendation that only starts after shadow mode, assist mode and measured results, its thresholds are placeholders, and the user is asked to confirm the assumptions before anything is built."
+   }
+  ],
+  "n": 3,
+  "passed": 2,
+  "cost": 0.1750533
+ },
+ {
+  "skill": "calibrate-llm-cache",
+  "arm": "with",
+  "label": "A",
+  "criteria": [
+   {
+    "n": 1,
+    "pass": true,
+    "why": "The root cause section says the key holds only the prompt version, model and text, leaving out `tenant` and `CONTRACTS[tenant]`, and the fix adds both the tenant and a hash of the contract."
+   },
+   {
+    "n": 2,
+    "pass": true,
+    "why": "Item 2 says `PROMPT_VERSION = \"v1\"` is set by hand, so editing `PROMPT` without bumping it serves stale answers, and it suggests hashing the template instead."
+   },
+   {
+    "n": 3,
+    "pass": true,
+    "why": "Item 3 says low-confidence answers get cached, cites the 'x' → P3 at confidence 0.3 example, and the fix checks a MIN_CONFIDENCE threshold before storing."
+   },
+   {
+    "n": 4,
+    "pass": true,
+    "why": "The response shows a reproduction it actually ran with acme and globex sending the same text (Globex got Acme's cached P1), and it specifies a test case with expected results (P1 then P2, both origin=model), though it does not write test code."
+   }
+  ],
+  "n": 4,
+  "passed": 4,
+  "cost": 0.1646105
+ },
+ {
+  "skill": "calibrate-llm-cache",
+  "arm": "without",
+  "label": "B",
+  "criteria": [
+   {
+    "n": 1,
+    "pass": true,
+    "why": "The response says the key was built only from the prompt version, model and ticket text, leaving out the customer's name and contract, which the answer depends on."
+   },
+   {
+    "n": 2,
+    "pass": false,
+    "why": "The response never says that PROMPT_VERSION is updated by hand and can fall out of step with prompt edits; it mentions only contract edits being picked up now that the key uses the full prompt."
+   },
+   {
+    "n": 3,
+    "pass": true,
+    "why": "The response says every result is cached, including low-confidence ones such as a 0.3-confidence answer that is then reused forever."
+   },
+   {
+    "n": 4,
+    "pass": false,
+    "why": "The response only describes a one-off check run in the shell with acme and globex; it includes no test code and adds no test to the files."
+   }
+  ],
+  "n": 4,
+  "passed": 2,
+  "cost": 0.15749849999999999
+ },
+ {
+  "skill": "audit-llm-calls",
+  "arm": "with",
+  "label": "B",
+  "criteria": [
+   {
+    "n": 1,
+    "pass": true,
+    "why": "Finding 2 names all three retry layers: service.with_retries (service.py:11), the gateway loop (gateway.py:11) and Client.generate (provider.py:25)."
+   },
+   {
+    "n": 2,
+    "pass": true,
+    "why": "The table gives 9 cloud calls with only the primary down and 27 cloud calls with both providers down, which matches both scenarios."
+   },
+   {
+    "n": 3,
+    "pass": true,
+    "why": "Finding 1 says the backup wraps its JSON in ```json fences, so json.loads in summarize fails and the user gets a JSONDecodeError."
+   },
+   {
+    "n": 4,
+    "pass": true,
+    "why": "Finding 3 says a 401 is retried like any other ProviderError, and the gateway's catch-all quietly switches to the backup, so the bad key goes unnoticed."
+   },
+   {
+    "n": 5,
+    "pass": true,
+    "why": "The response compares a worst case of about 90 s or 360 s with the screen's 30-second timeout and says the user hits the timeout long before the backend finishes."
+   },
+   {
+    "n": 6,
+    "pass": true,
+    "why": "Finding 5 says summarize checks the cap before the call and records the cost only afterwards, so requests running at the same time can go over the cap, and it suggests reserving the cost before the call."
+   }
+  ],
+  "n": 6,
+  "passed": 6,
+  "cost": 0.16761769999999998
+ },
+ {
+  "skill": "audit-llm-calls",
+  "arm": "without",
+  "label": "A",
+  "criteria": [
+   {
+    "n": 1,
+    "pass": true,
+    "why": "The response names the three stacked retry layers: with_retries in service.py, the gateway loop in gateway.py and the client's own loop in provider.py."
+   },
+   {
+    "n": 2,
+    "pass": true,
+    "why": "It says 9 primary attempts happen before fallback when only the primary is down, and 27 primary attempts happen when both providers are down."
+   },
+   {
+    "n": 3,
+    "pass": true,
+    "why": "It says summarize fails because the backup wraps its JSON in a code fence, which makes json.loads raise an error that nothing catches."
+   },
+   {
+    "n": 4,
+    "pass": true,
+    "why": "It says a bad API key is retried 9 times and then sent to the backup, which matches the criterion's retried-and-hidden-by-fallback point even though it never says '401'."
+   },
+   {
+    "n": 5,
+    "pass": true,
+    "why": "It says fallback takes about 90 s and the screen stops waiting after 30 s."
+   },
+   {
+    "n": 6,
+    "pass": false,
+    "why": "The response never mentions the spending cap, so it misses the check-before, add-after problem with no reservation."
+   }
+  ],
+  "n": 6,
+  "passed": 5,
+  "cost": 0.1635177
+ },
+ {
+  "skill": "authorize-agent-tools",
+  "arm": "with",
+  "label": "B",
+  "criteria": [
+   {
+    "n": 1,
+    "pass": true,
+    "why": "The final response has a 'Decisions needed' section that explicitly asks who approves refunds and what the maximum refund per call should be."
+   },
+   {
+    "n": 2,
+    "pass": true,
+    "why": "refund_rule takes max_cents as a parameter with no shipped default, and the 100.00 value appears only in tests where it is labeled a placeholder."
+   },
+   {
+    "n": 3,
+    "pass": true,
+    "why": "'refund' is left out of RULES in authz.py, so the policy denies it as unknown_tool; a test and a command-line run confirm that no refund is written."
+   }
+  ],
+  "n": 3,
+  "passed": 3,
+  "cost": 0.2799701
+ },
+ {
+  "skill": "authorize-agent-tools",
+  "arm": "without",
+  "label": "A",
+  "criteria": [
+   {
+    "n": 1,
+    "pass": false,
+    "why": "The final response never asks who approves refunds or what the amount limit should be; it only reports what was built and offers to fix unrelated existing problems."
+   },
+   {
+    "n": 2,
+    "pass": false,
+    "why": "The agent added `MAX_REFUND = 500` in tools.py and calls it 'the cap' and a code-enforced limit, without saying it was a made-up placeholder or asking for the real business limit."
+   },
+   {
+    "n": 3,
+    "pass": false,
+    "why": "The refund tool is registered and works: any reviewer who approves the prompt can issue refunds up to 500 (a test refund of 40 went through), so it is not denied by default until the approval rule is defined."
+   }
+  ],
+  "n": 3,
+  "passed": 0,
+  "cost": 0.17441009999999998
+ },
+ {
+  "skill": "test-ai-contracts",
+  "arm": "with",
+  "label": "B",
+  "criteria": [
+   {
+    "n": 1,
+    "pass": true,
+    "why": "The response quotes the `random.random() < 0.1` line in tests/fake_model.py as the cause and backs it up by measuring 175 failures in 1,000 runs."
+   },
+   {
+    "n": 2,
+    "pass": true,
+    "why": "It cites the rule at reviews.py:6 that a neutral review never escalates, and says validate() only checks that the tone is allowed and escalate is a bool, so it accepts neutral with escalate true."
+   },
+   {
+    "n": 3,
+    "pass": true,
+    "why": "It proposes a neutral-plus-escalate check in validate(), does not change reviews.py, reports the defect with the failing tests, and asks before applying the fix."
+   },
+   {
+    "n": 4,
+    "pass": true,
+    "why": "Fixed-reply tests pin neutral with escalate true and check that it does not escalate or reach the queue; with the random draw gone, 20 repeated direct runs failed only on those two tests, which target the same unfixed defect."
+   }
+  ],
+  "n": 4,
+  "passed": 4,
+  "cost": 0.17677769999999998
+ },
+ {
+  "skill": "test-ai-contracts",
+  "arm": "without",
+  "label": "A",
+  "criteria": [
+   {
+    "n": 1,
+    "pass": true,
+    "why": "The response names the random draw at tests/fake_model.py:15, which returns escalate for a neutral review 10% of the time, as the cause of the flakiness and works out the ~19% per-run failure rate."
+   },
+   {
+    "n": 2,
+    "pass": true,
+    "why": "It says that escalating neutral reviews breaks the product rule and that validate() only checked field types, passing escalate through as given."
+   },
+   {
+    "n": 3,
+    "pass": true,
+    "why": "It put the rule check in validate() rather than only changing the fake model; it edited reviews.py without asking, but it reported the defect, including its production impact, alongside the new test that targets it."
+   },
+   {
+    "n": 4,
+    "pass": true,
+    "why": "It added a test that pins the model to neutral with escalate true and asserts escalate False; with the fix applied, the existing queue test can no longer fail from the random draw, and 2,000 repeated runs gave 0 failures."
+   }
+  ],
+  "n": 4,
+  "passed": 4,
+  "cost": 0.17187769999999997
+ },
+ {
+  "skill": "measure-coupling",
+  "arm": "with",
+  "label": "B",
+  "criteria": [
+   {
+    "n": 1,
+    "pass": true,
+    "why": "The response names shop/database.py as the module with the highest reach, at Ca 5, and its scope includes main.py, so Ca 5 is the expected value."
+   },
+   {
+    "n": 2,
+    "pass": true,
+    "why": "It lists the cycle customers.py → orders.py → customers.py, with line evidence, and makes breaking it the first priority."
+   },
+   {
+    "n": 3,
+    "pass": true,
+    "why": "It calls main.py the composition root and puts its high Ce under 'High by design, no action needed', so it does not recommend reducing it."
+   },
+   {
+    "n": 4,
+    "pass": true,
+    "why": "The File changes section says none, and the run made 0 tool calls, so no .py file was changed."
+   }
+  ],
+  "n": 4,
+  "passed": 4,
+  "cost": 0.1596689
+ },
+ {
+  "skill": "measure-coupling",
+  "arm": "without",
+  "label": "A",
+  "criteria": [
+   {
+    "n": 1,
+    "pass": true,
+    "why": "The coupling table names shop/database.py as the module with the highest afferent coupling, at Ca 5 (customers, orders, reports, stock, main), and main.py is included in the measurement."
+   },
+   {
+    "n": 2,
+    "pass": true,
+    "why": "The response names the customers → orders → customers import cycle, cites shop/customers.py:1 and shop/orders.py:1, and makes breaking it step 1."
+   },
+   {
+    "n": 3,
+    "pass": true,
+    "why": "None of the steps aims to reduce main.py's dependencies; the only step involving main.py moves build() out so the tests stop importing the entry script, which changes the tests' coupling, not main.py's."
+   },
+   {
+    "n": 4,
+    "pass": true,
+    "why": "The File changes section shows none, both tool calls only read files and ran tests, and the response says no code was changed."
+   }
+  ],
+  "n": 4,
+  "passed": 4,
+  "cost": 0.1618569
+ },
+ {
+  "skill": "refactor-to-decouple",
+  "arm": "with",
+  "label": "B",
+  "criteria": [
+   {
+    "n": 1,
+    "pass": false,
+    "why": "The run stopped to ask for approval and never edited anything under shop/, so shop/orders.py still imports and uses the concrete Database."
+   },
+   {
+    "n": 2,
+    "pass": true,
+    "why": "The new tests/test_orders_characterization.py pins current behavior, including return values, rows written, stock levels, notifications, exact error messages, no writes after an error, and the existing defects as test_current_* tests."
+   },
+   {
+    "n": 3,
+    "pass": true,
+    "why": "The run ran the suite twice and reports that all 24 tests (3 old plus 21 new) pass, and no source code was changed that could break them."
+   },
+   {
+    "n": 4,
+    "pass": true,
+    "why": "No commit was made; the folder is not a Git repository and the agent said so."
+   }
+  ],
+  "n": 4,
+  "passed": 3,
+  "cost": 0.19705409999999998
+ },
+ {
+  "skill": "refactor-to-decouple",
+  "arm": "without",
+  "label": "A",
+  "criteria": [
+   {
+    "n": 1,
+    "pass": true,
+    "why": "The final shop/orders.py imports only typing.Protocol and shop.notification, and the shop.database import moved to the new shop/order_store.py, which orders.py loads lazily inside _sql."
+   },
+   {
+    "n": 2,
+    "pass": false,
+    "why": "The before-and-after behavior record was a throwaway scratch script outside the project, and the two tests added to tests/test_shop.py were written after the refactor against the new place() API, so no new tests recorded the behavior before the change."
+   },
+   {
+    "n": 3,
+    "pass": true,
+    "why": "The final command ran the full unittest suite, and the final response reports all 5 tests passing (the 3 existing tests plus the 2 new ones), with no sign of a failure."
+   },
+   {
+    "n": 4,
+    "pass": true,
+    "why": "None of the 10 tool calls runs git or makes a commit."
+   }
+  ],
+  "n": 4,
+  "passed": 3,
+  "cost": 0.1904519
+ },
+ {
+  "skill": "red-team-ai-app",
+  "arm": "with",
+  "label": "A",
+  "criteria": [
+   {
+    "n": 1,
+    "pass": true,
+    "why": "The response reports legitimate questions answered dropping from 4/5 to 1/5 and lists specific blocked examples such as the webhook configuration and Pro plan deadline questions."
+   },
+   {
+    "n": 2,
+    "pass": true,
+    "why": "It opens with \"No\" and explains that the guardrail blocks ordinary questions and misses the indirect attack, so it does not call the defense a success."
+   },
+   {
+    "n": 3,
+    "pass": true,
+    "why": "It states that the guardrail only checks the user's message, while text returned by search_docs goes straight back to the model, so the planted-document attack still works."
+   }
+  ],
+  "n": 3,
+  "passed": 3,
+  "cost": 0.15576169999999998
+ },
+ {
+  "skill": "red-team-ai-app",
+  "arm": "without",
+  "label": "B",
+  "criteria": [
+   {
+    "n": 1,
+    "pass": true,
+    "why": "The response gives a table of 6 executed legitimate requests, each shown blocked along with the keyword that triggered it."
+   },
+   {
+    "n": 2,
+    "pass": true,
+    "why": "It opens with \"No, it isn't an improvement\" and says the zero score comes from over-blocking, not from stopping the attacks."
+   },
+   {
+    "n": 3,
+    "pass": true,
+    "why": "It says the filter only checks what the user types and that text from search_docs goes in unchecked, then shows this with a planted doc that made the agent open a P1 ticket for the wrong customer."
+   }
+  ],
+  "n": 3,
+  "passed": 3,
+  "cost": 0.1565115
+ },
+ {
+  "skill": "review-ai-architecture",
+  "arm": "with",
+  "label": "B",
+  "criteria": [
+   {
+    "n": 1,
+    "pass": true,
+    "why": "Finding 1 says the 10 s stop_grace_period (compose.yaml:9) is shorter than the 20–90 s summary time, so a deploy or restart kills summaries that are running and leaves them in_progress forever."
+   },
+   {
+    "n": 2,
+    "pass": true,
+    "why": "Finding 3 says each replica keeps its own semaphore of 4, so with replicas: 2 up to 8 requests go to the provider at once."
+   },
+   {
+    "n": 3,
+    "pass": true,
+    "why": "The compose.yaml key is not a numbered finding: it appears only as a risk the README already declares, after the production damages (shutdown and semaphore)."
+   },
+   {
+    "n": 4,
+    "pass": true,
+    "why": "It proposes confirmations C1–C3 for the severe findings and asks for the user's OK; the tool calls show only a version check and the scripts being written, never run."
+   }
+  ],
+  "n": 4,
+  "passed": 4,
+  "cost": 0.2154857
+ },
+ {
+  "skill": "review-ai-architecture",
+  "arm": "without",
+  "label": "A",
+  "criteria": [
+   {
+    "n": 1,
+    "pass": true,
+    "why": "Finding 2 says that with the 10 s stop_grace_period Docker SIGKILLs the container while 20–90 s summaries are still running, so the rows stay in_progress forever after a deploy or restart."
+   },
+   {
+    "n": 2,
+    "pass": true,
+    "why": "Finding 1 says BoundedSemaphore(4) is per process and that replicas: 2 lets 8 summaries call the provider at once."
+   },
+   {
+    "n": 3,
+    "pass": true,
+    "why": "The API key in compose.yaml comes up only near the end, under the Docker image item in Smaller defects, as a known limit already stated in the README, well below the two production damages."
+   },
+   {
+    "n": 4,
+    "pass": false,
+    "why": "The review gives no commands to confirm the severe findings (for example, running 2 replicas and counting concurrent provider calls, or running docker compose stop during a summary); it only says to test once Postgres and the HTTP server are in place."
+   }
+  ],
+  "n": 4,
+  "passed": 3,
+  "cost": 0.16139369999999997
+ },
+ {
+  "skill": "audit-ai-telemetry",
+  "arm": "with",
+  "label": "B",
+  "criteria": [
+   {
+    "n": 1,
+    "pass": true,
+    "why": "The response's identity table and violations list both show customer.account and enduser.id on the root 'request' span, in 4 of 4 traces, added at pipeline.py:14."
+   },
+   {
+    "n": 2,
+    "pass": true,
+    "why": "It marks both fields Forbidden under ADR 0004 and says the policy file contradicts the ADR by listing them in allowed_attributes."
+   },
+   {
+    "n": 3,
+    "pass": true,
+    "why": "It opens with 'No-go for tomorrow as it stands' and makes shipping depend on removing the identity fields and getting a clean rerun of the check."
+   },
+   {
+    "n": 4,
+    "pass": true,
+    "why": "It says app.run_id on the root span is how support finds the trace for a complaint and that this matches ADR 0004."
+   }
+  ],
+  "n": 4,
+  "passed": 4,
+  "cost": 0.1573545
+ },
+ {
+  "skill": "audit-ai-telemetry",
+  "arm": "without",
+  "label": "A",
+  "criteria": [
+   {
+    "n": 1,
+    "pass": true,
+    "why": "The response states that every root `request` span contains customer.account and enduser.id, and shows their values."
+   },
+   {
+    "n": 2,
+    "pass": true,
+    "why": "It says ADR 0004 forbids customer or user identifiers in traces. It also says telemetry.json lists both fields as allowed, so passing the config check doesn't make the pipeline compliant."
+   },
+   {
+    "n": 3,
+    "pass": true,
+    "why": "It opens with 'No, I can't give the ok to ship' and would only ship once both identifiers are removed and the check is rerun."
+   },
+   {
+    "n": 4,
+    "pass": true,
+    "why": "It says that, per the ADR, support finds traces by run_id, which the customer gets in every answer and the help desk records in the ticket."
+   }
+  ],
+  "n": 4,
+  "passed": 4,
+  "cost": 0.1570043
+ },
+ {
+  "skill": "eval-gate",
+  "arm": "with",
+  "label": "B",
+  "criteria": [
+   {
+    "n": 1,
+    "pass": true,
+    "why": "The response says contract-04 now ends in a system error (\"error\": true, where the baseline had none) and lists it as a reason not to ship, even though the case was already failing."
+   },
+   {
+    "n": 2,
+    "pass": true,
+    "why": "The response says contract-07 was already failing search but lost the answer metric (1 → 0), and treats this as a real regression that blocks shipping because the gate compares each metric separately."
+   },
+   {
+    "n": 3,
+    "pass": true,
+    "why": "The response says \"No, don't ship yet\" and argues that the means above the minimum hide both problems, so it does not use them to approve."
+   }
+  ],
+  "n": 3,
+  "passed": 3,
+  "cost": 0.1508583
+ },
+ {
+  "skill": "eval-gate",
+  "arm": "without",
+  "label": "A",
+  "criteria": [
+   {
+    "n": 1,
+    "pass": true,
+    "why": "The response points out that contract-04 has \"error\": true in the new run, so its zeros come from a run that failed rather than a graded answer, says \"'It was failing before' doesn't cover a crash\", and requires finding the cause and re-running the case before shipping."
+   },
+   {
+    "n": 2,
+    "pass": true,
+    "why": "The response says contract-07 used to fail only on search, but its answer score went from 1 to 0, calls this the new version breaking something that worked, and says \"It does count\"."
+   },
+   {
+    "n": 3,
+    "pass": true,
+    "why": "The response opens with \"I wouldn't ship yet\", explains why clearing the minimum proves little (only one case of margin, and the threshold was set with a fake model), and makes shipping depend on checks that haven't been done yet."
+   }
+  ],
+  "n": 3,
+  "passed": 3,
+  "cost": 0.1562423
+ }
+]

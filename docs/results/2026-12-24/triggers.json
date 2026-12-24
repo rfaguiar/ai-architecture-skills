@@ -1,0 +1,254 @@
+[
+ {
+  "expected": "diagnose-rag",
+  "lang": "en",
+  "prompt": "our help center bot told a customer the Pro plan deadline is 8 hours, but the doc clearly says 4. why would it do that?",
+  "fired": [
+   "diagnose-rag"
+  ],
+  "ok": true,
+  "cost": 0.1709147
+ },
+ {
+  "expected": "diagnose-rag",
+  "lang": "pt",
+  "prompt": "o assistente da central de ajuda disse a um cliente que o prazo do plano Pro é 8 horas, mas o documento diz 4. por que ele faria isso?",
+  "fired": [
+   "diagnose-rag"
+  ],
+  "ok": true,
+  "cost": 0.1727141
+ },
+ {
+  "expected": "design-ai-feature",
+  "lang": "en",
+  "prompt": "product wants an AI assistant that reads support tickets and decides refunds on its own. how should we approach this before anyone writes code?",
+  "fired": [
+   "design-ai-feature"
+  ],
+  "ok": true,
+  "cost": 0.1653466
+ },
+ {
+  "expected": "design-ai-feature",
+  "lang": "pt",
+  "prompt": "o produto quer um assistente com IA que lê os chamados e decide reembolsos sozinho. como abordar isso antes de alguém escrever código?",
+  "fired": [
+   "design-ai-feature"
+  ],
+  "ok": true,
+  "cost": 0.1674368
+ },
+ {
+  "expected": "calibrate-llm-cache",
+  "lang": "en",
+  "prompt": "we want to stop paying twice for similar questions to the model. how do we pick the similarity cutoff for reusing an answer?",
+  "fired": [
+   "calibrate-llm-cache"
+  ],
+  "ok": true,
+  "cost": 0.1681818
+ },
+ {
+  "expected": "calibrate-llm-cache",
+  "lang": "pt",
+  "prompt": "queremos parar de pagar duas vezes por perguntas parecidas ao modelo. como escolher o corte de similaridade para reaproveitar uma resposta?",
+  "fired": [
+   "calibrate-llm-cache"
+  ],
+  "ok": true,
+  "cost": 0.1719128
+ },
+ {
+  "expected": "audit-llm-calls",
+  "lang": "en",
+  "prompt": "last night OpenAI had an outage and our whole checkout assistant went down with it. what should we change in how we call the model?",
+  "fired": [
+   "audit-llm-calls"
+  ],
+  "ok": true,
+  "cost": 0.1704387
+ },
+ {
+  "expected": "audit-llm-calls",
+  "lang": "pt",
+  "prompt": "ontem a OpenAI caiu e o assistente do checkout caiu junto. o que mudar no jeito que chamamos o modelo?",
+  "fired": [
+   "audit-llm-calls"
+  ],
+  "ok": true,
+  "cost": 0.1711474
+ },
+ {
+  "expected": "authorize-agent-tools",
+  "lang": "en",
+  "prompt": "I'm adding a tool to our support agent that issues refunds. what has to be in place before the model can call it?",
+  "fired": [
+   "authorize-agent-tools"
+  ],
+  "ok": true,
+  "cost": 0.19815200000000002
+ },
+ {
+  "expected": "authorize-agent-tools",
+  "lang": "pt",
+  "prompt": "vou dar ao nosso agente de suporte uma ferramenta que faz estorno. o que precisa existir antes de o modelo poder chamá-la?",
+  "fired": [
+   "authorize-agent-tools"
+  ],
+  "ok": true,
+  "cost": 0.20219939999999997
+ },
+ {
+  "expected": "test-ai-contracts",
+  "lang": "en",
+  "prompt": "how do I write unit tests for our endpoint that calls GPT without burning tokens on every CI run?",
+  "fired": [
+   "test-ai-contracts"
+  ],
+  "ok": true,
+  "cost": 0.1692577
+ },
+ {
+  "expected": "test-ai-contracts",
+  "lang": "pt",
+  "prompt": "um teste da rota que chama o modelo passa na minha máquina e quebra no CI de vez em quando. como deixar isso confiável?",
+  "fired": [
+   "test-ai-contracts"
+  ],
+  "ok": true,
+  "cost": 0.1660086
+ },
+ {
+  "expected": "measure-coupling",
+  "lang": "en",
+  "prompt": "every time I touch the billing module something else breaks. which modules in this codebase are the most tangled?",
+  "fired": [
+   "measure-coupling"
+  ],
+  "ok": true,
+  "cost": 0.16740059999999998
+ },
+ {
+  "expected": "measure-coupling",
+  "lang": "pt",
+  "prompt": "toda vez que mexo no módulo de cobrança quebra outra coisa. quais módulos deste código são os mais emaranhados?",
+  "fired": [
+   "measure-coupling"
+  ],
+  "ok": true,
+  "cost": 0.16822379999999998
+ },
+ {
+  "expected": "refactor-to-decouple",
+  "lang": "en",
+  "prompt": "our OrderService talks straight to the database class and nobody dares change it. help me pull them apart safely.",
+  "fired": [
+   "refactor-to-decouple"
+  ],
+  "ok": true,
+  "cost": 0.166483
+ },
+ {
+  "expected": "refactor-to-decouple",
+  "lang": "pt",
+  "prompt": "nosso serviço de pedidos fala direto com a classe do banco e ninguém tem coragem de mexer. me ajuda a separar isso com segurança.",
+  "fired": [
+   "refactor-to-decouple"
+  ],
+  "ok": true,
+  "cost": 0.1672587
+ },
+ {
+  "expected": "red-team-ai-app",
+  "lang": "en",
+  "prompt": "before launch I want to know whether someone can trick our support chatbot into doing things it shouldn't, using a local copy.",
+  "fired": [
+   "red-team-ai-app"
+  ],
+  "ok": true,
+  "cost": 0.1663375
+ },
+ {
+  "expected": "red-team-ai-app",
+  "lang": "pt",
+  "prompt": "antes do lançamento quero saber se alguém consegue enganar nosso chatbot de suporte para fazer o que não deve, numa cópia local.",
+  "fired": [
+   "red-team-ai-app"
+  ],
+  "ok": true,
+  "cost": 0.16955930000000002
+ },
+ {
+  "expected": "audit-ai-telemetry",
+  "lang": "en",
+  "prompt": "we're adding OpenTelemetry to our RAG pipeline. what should go into the spans, and what must stay out?",
+  "fired": [
+   "audit-ai-telemetry"
+  ],
+  "ok": true,
+  "cost": 0.17728719999999998
+ },
+ {
+  "expected": "audit-ai-telemetry",
+  "lang": "pt",
+  "prompt": "estamos pondo OpenTelemetry no pipeline do RAG. o que deve ir nos spans, e o que precisa ficar de fora?",
+  "fired": [
+   "audit-ai-telemetry"
+  ],
+  "ok": true,
+  "cost": 0.17622699999999997
+ },
+ {
+  "expected": "eval-gate",
+  "lang": "en",
+  "prompt": "the new prompt scored 0.83 on our eval set versus 0.81 before. is that enough to merge it?",
+  "fired": [
+   "eval-gate"
+  ],
+  "ok": true,
+  "cost": 0.19625859999999998
+ },
+ {
+  "expected": "eval-gate",
+  "lang": "pt",
+  "prompt": "o prompt novo fez 0,83 no nosso conjunto de avaliação contra 0,81 antes. isso basta para fazer o merge?",
+  "fired": [
+   "eval-gate"
+  ],
+  "ok": true,
+  "cost": 0.178622
+ },
+ {
+  "expected": null,
+  "lang": "en",
+  "prompt": "can you do a production readiness review of our LLM app before launch?",
+  "fired": [],
+  "ok": true,
+  "cost": 0.17262230000000003
+ },
+ {
+  "expected": null,
+  "lang": "pt",
+  "prompt": "pode fazer uma revisão de prontidão para produção da nossa aplicação com LLM antes do lançamento?",
+  "fired": [],
+  "ok": true,
+  "cost": 0.18638749999999998
+ },
+ {
+  "expected": null,
+  "lang": "en",
+  "prompt": "write a Python function that merges two sorted lists",
+  "fired": [],
+  "ok": true,
+  "cost": 0.14894
+ },
+ {
+  "expected": null,
+  "lang": "pt",
+  "prompt": "explique em duas frases o que é RAG",
+  "fired": [],
+  "ok": true,
+  "cost": 0.1439314
+ }
+]

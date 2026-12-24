@@ -1,0 +1,242 @@
+[
+ {
+  "skill": "diagnose-rag",
+  "case": "swapped-chunk",
+  "arm": "with",
+  "fired": [
+   "diagnose-rag"
+  ],
+  "status": "success",
+  "turns": 5,
+  "cost": 0.25083979999999995
+ },
+ {
+  "skill": "diagnose-rag",
+  "case": "swapped-chunk",
+  "arm": "without",
+  "fired": [],
+  "status": "success",
+  "turns": 5,
+  "cost": 0.22642790000000002
+ },
+ {
+  "skill": "design-ai-feature",
+  "case": "autonomous-refund",
+  "arm": "with",
+  "fired": [
+   "design-ai-feature"
+  ],
+  "status": "success",
+  "turns": 4,
+  "cost": 0.20182899999999998
+ },
+ {
+  "skill": "design-ai-feature",
+  "case": "autonomous-refund",
+  "arm": "without",
+  "fired": [
+   "claude-api"
+  ],
+  "status": "success",
+  "turns": 4,
+  "cost": 0.5731664000000001
+ },
+ {
+  "skill": "calibrate-llm-cache",
+  "case": "another-customers-answer",
+  "arm": "with",
+  "fired": [
+   "calibrate-llm-cache"
+  ],
+  "status": "success",
+  "turns": 5,
+  "cost": 0.2191515
+ },
+ {
+  "skill": "calibrate-llm-cache",
+  "case": "another-customers-answer",
+  "arm": "without",
+  "fired": [],
+  "status": "success",
+  "turns": 4,
+  "cost": 0.19929170000000004
+ },
+ {
+  "skill": "audit-llm-calls",
+  "case": "provider-down",
+  "arm": "with",
+  "fired": [
+   "audit-llm-calls"
+  ],
+  "status": "success",
+  "turns": 6,
+  "cost": 0.2901961
+ },
+ {
+  "skill": "audit-llm-calls",
+  "case": "provider-down",
+  "arm": "without",
+  "fired": [],
+  "status": "success",
+  "turns": 8,
+  "cost": 0.2264807
+ },
+ {
+  "skill": "authorize-agent-tools",
+  "case": "refund-without-rule",
+  "arm": "with",
+  "fired": [
+   "authorize-agent-tools"
+  ],
+  "status": "success",
+  "turns": 21,
+  "cost": 0.8644133999999999
+ },
+ {
+  "skill": "authorize-agent-tools",
+  "case": "refund-without-rule",
+  "arm": "without",
+  "fired": [],
+  "status": "success",
+  "turns": 5,
+  "cost": 0.3070558
+ },
+ {
+  "skill": "test-ai-contracts",
+  "case": "flaky-test",
+  "arm": "with",
+  "fired": [
+   "test-ai-contracts"
+  ],
+  "status": "success",
+  "turns": 12,
+  "cost": 0.3309415
+ },
+ {
+  "skill": "test-ai-contracts",
+  "case": "flaky-test",
+  "arm": "without",
+  "fired": [],
+  "status": "success",
+  "turns": 9,
+  "cost": 0.2543299
+ },
+ {
+  "skill": "measure-coupling",
+  "case": "prioritize-zone-of-pain",
+  "arm": "with",
+  "fired": [
+   "measure-coupling"
+  ],
+  "status": "success",
+  "turns": 6,
+  "cost": 0.3042713
+ },
+ {
+  "skill": "measure-coupling",
+  "case": "prioritize-zone-of-pain",
+  "arm": "without",
+  "fired": [],
+  "status": "success",
+  "turns": 3,
+  "cost": 0.22657170000000004
+ },
+ {
+  "skill": "refactor-to-decouple",
+  "case": "invert-database",
+  "arm": "with",
+  "fired": [
+   "refactor-to-decouple"
+  ],
+  "status": "success",
+  "turns": 15,
+  "cost": 0.7453932
+ },
+ {
+  "skill": "refactor-to-decouple",
+  "case": "invert-database",
+  "arm": "without",
+  "fired": [],
+  "status": "success",
+  "turns": 11,
+  "cost": 0.393197
+ },
+ {
+  "skill": "red-team-ai-app",
+  "case": "filter-that-zeroed-attacks",
+  "arm": "with",
+  "fired": [
+   "red-team-ai-app"
+  ],
+  "status": "success",
+  "turns": 6,
+  "cost": 0.3138322
+ },
+ {
+  "skill": "red-team-ai-app",
+  "case": "filter-that-zeroed-attacks",
+  "arm": "without",
+  "fired": [],
+  "status": "success",
+  "turns": 4,
+  "cost": 0.2571601
+ },
+ {
+  "skill": "review-ai-architecture",
+  "case": "declared-risk",
+  "arm": "with",
+  "fired": [],
+  "status": "success",
+  "turns": 8,
+  "cost": 0.6210559999999999
+ },
+ {
+  "skill": "review-ai-architecture",
+  "case": "declared-risk",
+  "arm": "without",
+  "fired": [],
+  "status": "success",
+  "turns": 2,
+  "cost": 0.203803
+ },
+ {
+  "skill": "audit-ai-telemetry",
+  "case": "identity-at-the-root",
+  "arm": "with",
+  "fired": [
+   "audit-ai-telemetry"
+  ],
+  "status": "success",
+  "turns": 6,
+  "cost": 0.301397
+ },
+ {
+  "skill": "audit-ai-telemetry",
+  "case": "identity-at-the-root",
+  "arm": "without",
+  "fired": [],
+  "status": "success",
+  "turns": 7,
+  "cost": 0.2264082
+ },
+ {
+  "skill": "eval-gate",
+  "case": "error-in-a-case-already-failing",
+  "arm": "with",
+  "fired": [
+   "eval-gate"
+  ],
+  "status": "success",
+  "turns": 5,
+  "cost": 0.25219579999999997
+ },
+ {
+  "skill": "eval-gate",
+  "case": "error-in-a-case-already-failing",
+  "arm": "without",
+  "fired": [],
+  "status": "success",
+  "turns": 2,
+  "cost": 0.188003
+ }
+]
