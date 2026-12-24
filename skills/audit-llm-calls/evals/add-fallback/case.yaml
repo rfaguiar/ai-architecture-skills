@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: add-fallback
+expected_outcome: |
+  Implements a fallback that validates the backup's output and has a degraded mode, with a test for JSON inside code fences.
+context:
+  scaffold_script: place-files.sh

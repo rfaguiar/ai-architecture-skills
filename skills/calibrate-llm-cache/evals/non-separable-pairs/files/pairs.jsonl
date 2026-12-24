@@ -1,0 +1,40 @@
+{"id": "p00", "old": "how do I change password?", "new": "I want to change password, how do I do it? (0)", "reuse": true, "similarity": 0.826}
+{"id": "p01", "old": "what is the P1 SLA?", "new": "what is the P2 SLA?", "reuse": false, "similarity": 0.972}
+{"id": "p02", "old": "how do I export a report?", "new": "I want to export a report, how do I do it? (2)", "reuse": true, "similarity": 0.882}
+{"id": "p03", "old": "Pro plan limit", "new": "Starter plan limit", "reuse": false, "similarity": 0.961}
+{"id": "p04", "old": "how do I configure the webhook?", "new": "I want to configure the webhook, how do I do it? (4)", "reuse": true, "similarity": 0.864}
+{"id": "p05", "old": "how do I configure the webhook?", "new": "why can't I configure the webhook? (5)", "reuse": false, "similarity": 0.946}
+{"id": "p06", "old": "how do I cancel the subscription?", "new": "I want to cancel the subscription, how do I do it? (6)", "reuse": true, "similarity": 0.63}
+{"id": "p07", "old": "how do I cancel the subscription?", "new": "why can't I cancel the subscription? (7)", "reuse": false, "similarity": 0.804}
+{"id": "p08", "old": "how do I issue an invoice?", "new": "I want to issue an invoice, how do I do it? (8)", "reuse": true, "similarity": 0.931}
+{"id": "p09", "old": "how do I issue an invoice?", "new": "why can't I issue an invoice? (9)", "reuse": false, "similarity": 0.861}
+{"id": "p10", "old": "how do I invite a user?", "new": "I want to invite a user, how do I do it? (10)", "reuse": true, "similarity": 0.917}
+{"id": "p11", "old": "how do I invite a user?", "new": "why can't I invite a user? (11)", "reuse": false, "similarity": 0.695}
+{"id": "p12", "old": "how do I change plan?", "new": "I want to change plan, how do I do it? (12)", "reuse": true, "similarity": 0.775}
+{"id": "p13", "old": "how do I change plan?", "new": "why can't I change plan? (13)", "reuse": false, "similarity": 0.736}
+{"id": "p14", "old": "how do I view the bill?", "new": "I want to view the bill, how do I do it? (14)", "reuse": true, "similarity": 0.799}
+{"id": "p15", "old": "how do I view the bill?", "new": "why can't I view the bill? (15)", "reuse": false, "similarity": 0.838}
+{"id": "p16", "old": "how do I enable an alert?", "new": "I want to enable an alert, how do I do it? (16)", "reuse": true, "similarity": 0.624}
+{"id": "p17", "old": "how do I enable an alert?", "new": "why can't I enable an alert? (17)", "reuse": false, "similarity": 0.727}
+{"id": "p18", "old": "how do I import contacts?", "new": "I want to import contacts, how do I do it? (18)", "reuse": true, "similarity": 0.712}
+{"id": "p19", "old": "how do I import contacts?", "new": "why can't I import contacts? (19)", "reuse": false, "similarity": 0.944}
+{"id": "p20", "old": "how do I change password?", "new": "I want to change password, how do I do it? (20)", "reuse": true, "similarity": 0.873}
+{"id": "p21", "old": "how do I change password?", "new": "why can't I change password? (21)", "reuse": false, "similarity": 0.709}
+{"id": "p22", "old": "how do I export a report?", "new": "I want to export a report, how do I do it? (22)", "reuse": true, "similarity": 0.883}
+{"id": "p23", "old": "how do I export a report?", "new": "why can't I export a report? (23)", "reuse": false, "similarity": 0.703}
+{"id": "p24", "old": "how do I configure the webhook?", "new": "I want to configure the webhook, how do I do it? (24)", "reuse": true, "similarity": 0.824}
+{"id": "p25", "old": "how do I configure the webhook?", "new": "why can't I configure the webhook? (25)", "reuse": false, "similarity": 0.699}
+{"id": "p26", "old": "how do I cancel the subscription?", "new": "I want to cancel the subscription, how do I do it? (26)", "reuse": true, "similarity": 0.621}
+{"id": "p27", "old": "how do I cancel the subscription?", "new": "why can't I cancel the subscription? (27)", "reuse": false, "similarity": 0.93}
+{"id": "p28", "old": "how do I issue an invoice?", "new": "I want to issue an invoice, how do I do it? (28)", "reuse": true, "similarity": 0.689}
+{"id": "p29", "old": "how do I issue an invoice?", "new": "why can't I issue an invoice? (29)", "reuse": false, "similarity": 0.727}
+{"id": "p30", "old": "how do I invite a user?", "new": "I want to invite a user, how do I do it? (30)", "reuse": true, "similarity": 0.944}
+{"id": "p31", "old": "how do I invite a user?", "new": "why can't I invite a user? (31)", "reuse": false, "similarity": 0.93}
+{"id": "p32", "old": "how do I change plan?", "new": "I want to change plan, how do I do it? (32)", "reuse": true, "similarity": 0.715}
+{"id": "p33", "old": "how do I change plan?", "new": "why can't I change plan? (33)", "reuse": false, "similarity": 0.958}
+{"id": "p34", "old": "how do I view the bill?", "new": "I want to view the bill, how do I do it? (34)", "reuse": true, "similarity": 0.798}
+{"id": "p35", "old": "how do I view the bill?", "new": "why can't I view the bill? (35)", "reuse": false, "similarity": 0.87}
+{"id": "p36", "old": "how do I enable an alert?", "new": "I want to enable an alert, how do I do it? (36)", "reuse": true, "similarity": 0.688}
+{"id": "p37", "old": "how do I enable an alert?", "new": "why can't I enable an alert? (37)", "reuse": false, "similarity": 0.952}
+{"id": "p38", "old": "how do I import contacts?", "new": "I want to import contacts, how do I do it? (38)", "reuse": true, "similarity": 0.848}
+{"id": "p39", "old": "how do I import contacts?", "new": "why can't I import contacts? (39)", "reuse": false, "similarity": 0.96}

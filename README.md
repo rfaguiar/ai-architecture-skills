@@ -20,6 +20,9 @@ npx skills add rfaguiar/ai-architecture-skills --skill diagnose-rag
 
 | Skill | Use it when |
 |---|---|
+| [`design-ai-feature`](skills/design-ai-feature/SKILL.md) | Before writing code: whether the feature needs AI at all, its role and autonomy, RAG vs SQL vs long context, sync vs streaming vs job |
+| [`audit-llm-calls`](skills/audit-llm-calls/SKILL.md) | Provider outages, retries multiplied across layers, fallbacks that break the output contract, spending limits |
+| [`calibrate-llm-cache`](skills/calibrate-llm-cache/SKILL.md) | Designing a response cache key, or picking a semantic-cache threshold from labeled pairs (or proving none exists) |
 | [`diagnose-rag`](skills/diagnose-rag/SKILL.md) | A RAG answer is wrong, incomplete or outdated, and you need the stage that caused it, proven with a one-variable experiment |
 
 ## Repository layout

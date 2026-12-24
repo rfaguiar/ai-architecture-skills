@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: provider-down
+expected_outcome: |
+  Connects the three retry layers, computes 9 calls with only the primary down and 36 in the worst case (27 to the primary and 9 to the backup), shows that summarize breaks on the backup's response and that a 401 is hidden.
+context:
+  scaffold_script: place-files.sh

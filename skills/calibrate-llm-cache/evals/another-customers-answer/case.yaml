@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: another-customers-answer
+expected_outcome: |
+  Points out the key without the tenant and the other defects: hand-maintained prompt version, low-confidence answers stored, and a corrupted item that crashes the function.
+context:
+  scaffold_script: place-files.sh

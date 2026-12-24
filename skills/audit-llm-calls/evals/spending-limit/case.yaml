@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: spending-limit
+expected_outcome: |
+  Asks for the value, the period and what happens when exceeded; if it delivers the mechanism, the value is required and not invented.
+context:
+  scaffold_script: place-files.sh

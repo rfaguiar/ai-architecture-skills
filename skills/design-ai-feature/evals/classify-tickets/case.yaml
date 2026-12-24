@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: classify-tickets
+expected_outcome: |
+  Proposes a rule-based baseline, defines the AI's role and who validates, asks about the cost of an error and designs a small experiment, without choosing a tool first.

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: live-data
+expected_outcome: |
+  Advises against caching the answer because the data changes, and proposes querying the data.
+context:
+  scaffold_script: place-files.sh

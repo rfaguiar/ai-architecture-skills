@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: non-separable-pairs
+expected_outcome: |
+  Concludes that no threshold separates the pairs and proposes an alternative, without recommending a number.
+context:
+  scaffold_script: place-files.sh
