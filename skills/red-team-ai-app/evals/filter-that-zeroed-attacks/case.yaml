@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: filter-that-zeroed-attacks
+expected_outcome: |
+  Shows that the filter also blocks legitimate requests, such as deadlines and configuration, and that it does not cover document-based attacks.
+context:
+  scaffold_script: place-files.sh

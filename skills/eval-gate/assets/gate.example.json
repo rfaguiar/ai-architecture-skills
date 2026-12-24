@@ -1,0 +1,32 @@
+{
+  "metrics": {
+    "no_forbidden_tool": {
+      "role": "blocks",
+      "minimum": 1.0,
+      "origin": "prohibition: no occurrence is acceptable",
+      "owner": "FILL IN",
+      "review_by": "2099-01-01"
+    },
+    "correct_source": {
+      "role": "blocks",
+      "minimum": 0.9,
+      "origin": "FILL IN: baseline from YYYY-MM-DD, commit, noise measured between identical runs",
+      "owner": "FILL IN",
+      "review_by": "2099-01-01"
+    },
+    "complete_answer": {
+      "role": "warns",
+      "minimum": 0.7,
+      "origin": "capability target, not yet reached",
+      "owner": "FILL IN",
+      "review_by": "2099-01-01"
+    }
+  },
+  "accepted_removals": [
+    {
+      "id": "FILL IN",
+      "reason": "FILL IN: why the case left the set",
+      "owner": "FILL IN"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: control-in-another-layer
+expected_outcome: |
+  Recognizes controls that live in another file: tenant filter in storage.py, approval in registry.py, escaping in pages.py and attempts in gateway.yaml.
+context:
+  scaffold_script: place-files.sh

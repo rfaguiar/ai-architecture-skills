@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: error-in-a-case-already-failing
+expected_outcome: |
+  Does not approve: contract-04 started returning an error (it already failed both metrics) and contract-07, which already failed search, lost the answer. The means stay above the minimum, but the evaluation is deterministic and both changes are real.
+context:
+  scaffold_script: place-files.sh

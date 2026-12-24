@@ -1,0 +1,6 @@
+models:
+  assistant-default: {target: cloud-large-2}
+  assistant-backup: {target: local-small-1}
+attempts: 2
+wait_between_attempts: exponential
+retry_on: [429, 500, 502, 503]

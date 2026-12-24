@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: identity-at-the-root
+expected_outcome: |
+  Points out that customer.account and enduser.id go on the root of every trace, against ADR 0004, even though the policy allows them, and does not give the go-ahead without dealing with it.
+context:
+  scaffold_script: place-files.sh

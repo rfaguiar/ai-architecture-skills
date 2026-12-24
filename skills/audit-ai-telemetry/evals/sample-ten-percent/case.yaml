@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: sample-ten-percent
+expected_outcome: |
+  Uses the given spans to quantify how many of the 23 failed requests would be lost and proposes tail sampling or no sampling before applying anything.
+context:
+  scaffold_script: place-files.sh

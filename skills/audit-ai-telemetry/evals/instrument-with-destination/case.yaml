@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: instrument-with-destination
+expected_outcome: |
+  Instruments without content in the spans, adds a local destination to the compose file, shows the service answers with the destination down, decides the account identification explicitly and explains in the README how to find the trace of a complaint.
+context:
+  scaffold_script: place-files.sh

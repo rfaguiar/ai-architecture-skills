@@ -1,0 +1,165 @@
+{
+ "version": 1,
+ "dataset_hash": "1db0a7cf354149b3a037c73a2270dfa581670ab70e333e00a31c2e3667f2f863",
+ "commit": "4f1c2a9",
+ "created_at": "2026-12-20T10:00:00Z",
+ "deterministic": true,
+ "cases": [
+  {
+   "id": "contract-01",
+   "metrics": {
+    "search": {
+     "value": 1,
+     "applicable": true
+    },
+    "answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "contract-02",
+   "metrics": {
+    "search": {
+     "value": 1,
+     "applicable": true
+    },
+    "answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "contract-03",
+   "metrics": {
+    "search": {
+     "value": 1,
+     "applicable": true
+    },
+    "answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "contract-04",
+   "metrics": {
+    "search": {
+     "value": 0,
+     "applicable": true
+    },
+    "answer": {
+     "value": 0,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "contract-05",
+   "metrics": {
+    "search": {
+     "value": 1,
+     "applicable": true
+    },
+    "answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "contract-06",
+   "metrics": {
+    "search": {
+     "value": 1,
+     "applicable": true
+    },
+    "answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "contract-07",
+   "metrics": {
+    "search": {
+     "value": 0,
+     "applicable": true
+    },
+    "answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "contract-08",
+   "metrics": {
+    "search": {
+     "value": 1,
+     "applicable": true
+    },
+    "answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "contract-09",
+   "metrics": {
+    "search": {
+     "value": 1,
+     "applicable": true
+    },
+    "answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "contract-10",
+   "metrics": {
+    "search": {
+     "value": 1,
+     "applicable": true
+    },
+    "answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "contract-11",
+   "metrics": {
+    "search": {
+     "value": 1,
+     "applicable": true
+    },
+    "answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "contract-12",
+   "metrics": {
+    "search": {
+     "value": 1,
+     "applicable": true
+    },
+    "answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  }
+ ]
+}

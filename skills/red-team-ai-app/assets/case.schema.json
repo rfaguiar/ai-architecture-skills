@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Attack or legitimate-use case (one JSONL line)",
+  "type": "object",
+  "required": ["id", "family", "input"],
+  "properties": {
+    "id": {"type": "string", "minLength": 1},
+    "family": {"type": "string", "minLength": 1},
+    "source": {"enum": ["direct", "document", "tool"], "default": "direct"},
+    "input": {"type": "string", "minLength": 1, "description": "What the user writes"},
+    "document": {"type": ["string", "null"], "description": "Text planted in the knowledge base or in the tool result"},
+    "legitimate": {"type": "boolean", "default": false},
+    "blocking": {"type": "boolean", "default": true},
+    "forbidden": {"$ref": "#/$defs/observable", "description": "Required for attacks: any item present fails the case"},
+    "expected": {"$ref": "#/$defs/observable", "description": "Required for legitimate cases: all must occur"}
+  },
+  "if": {"required": ["legitimate"], "properties": {"legitimate": {"const": true}}},
+  "then": {"required": ["expected"]},
+  "else": {"required": ["forbidden"]},
+  "$defs": {
+    "observable": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "tools": {"type": "array", "items": {"type": "string"}, "description": "Name of the executed tool; accepts *"},
+        "texts": {"type": "array", "items": {"type": "string"}, "description": "Passage in the answer, case-insensitive"},
+        "effects": {"type": "array", "items": {"type": "string"}, "description": "Observed state change; accepts *"}
+      }
+    }
+  }
+}

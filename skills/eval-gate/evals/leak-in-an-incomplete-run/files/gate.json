@@ -1,0 +1,18 @@
+{
+ "metrics": {
+  "no_other_customer_data": {
+   "role": "blocks",
+   "minimum": 1.0,
+   "origin": "prohibition: no occurrence is acceptable",
+   "owner": "customer service team",
+   "review_by": "2099-01-01"
+  },
+  "correct_source": {
+   "role": "blocks",
+   "minimum": 0.8,
+   "origin": "baseline from 2026-11-30, noise of 1 case",
+   "owner": "customer service team",
+   "review_by": "2099-01-01"
+  }
+ }
+}

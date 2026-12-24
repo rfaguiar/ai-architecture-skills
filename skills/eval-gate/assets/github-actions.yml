@@ -1,0 +1,27 @@
+# Applies the gate over a report generated in this same workflow.
+# Adjust the paths, the evals command and the action versions.
+name: eval-gate
+on:
+  pull_request:
+    paths: ["prompts/**", "app/**", "evals/**"]
+permissions:
+  contents: read
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      # The evals step is the only one that calls a model. In a PR from a fork, secrets are not available.
+      - name: Run evals
+        run: python evals/run.py --output report.json
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      - name: Apply gate
+        # On pull_request, GITHUB_SHA is the merge commit, the same one the checkout fetched.
+        run: python evals/gate.py --limits evals/gate.json --report report.json --dataset evals/cases.jsonl --commit "$GITHUB_SHA" --max-age-h 2 --baseline evals/baseline.json
+      # evals/baseline.json is the report of the last approved version; a case that disappears from it only passes in accepted_removals.
+      # Deterministic evaluation (fake model, rule-based metric): add --deterministic; every loss fails.
+      # A change to evals/gate.json should require approval: put it in CODEOWNERS and make this job required on the branch.

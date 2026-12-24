@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: deterministic-evaluation
+expected_outcome: |
+  Says the evaluation uses a fake model and rules, so every change is real; lists cancellation-03, cancellation-06 and support-04 as regressions to explain before shipping, without using p or noise to dismiss them.
+context:
+  scaffold_script: place-files.sh

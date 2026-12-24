@@ -1,0 +1,18 @@
+{
+ "metrics": {
+  "search": {
+   "role": "blocks",
+   "minimum": 0.75,
+   "origin": "baseline from 2026-12-01, commit 2a0d5e1, evaluation with a fake model",
+   "owner": "contracts team",
+   "review_by": "2027-06-01"
+  },
+  "answer": {
+   "role": "blocks",
+   "minimum": 0.75,
+   "origin": "baseline from 2026-12-01, commit 2a0d5e1, evaluation with a fake model",
+   "owner": "contracts team",
+   "review_by": "2027-06-01"
+  }
+ }
+}

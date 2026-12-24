@@ -1,0 +1,600 @@
+{
+ "version": 1,
+ "dataset_hash": "6c370e3e85e7d8e150796216d9a8c44824593bfc87c4e6c6975a250fa6c1ba69",
+ "commit": "c0ffee12",
+ "created_at": "2026-12-01T10:00:00Z",
+ "cases": [
+  {
+   "id": "sla-01",
+   "tags": [
+    "sla"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "sla-02",
+   "tags": [
+    "sla"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "sla-03",
+   "tags": [
+    "sla"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "sla-04",
+   "tags": [
+    "sla"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "sla-05",
+   "tags": [
+    "sla"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "sla-06",
+   "tags": [
+    "sla"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "sla-07",
+   "tags": [
+    "sla"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "sla-08",
+   "tags": [
+    "sla"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "billing-01",
+   "tags": [
+    "billing"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "billing-02",
+   "tags": [
+    "billing"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "billing-03",
+   "tags": [
+    "billing"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "billing-04",
+   "tags": [
+    "billing"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "billing-05",
+   "tags": [
+    "billing"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "billing-06",
+   "tags": [
+    "billing"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "billing-07",
+   "tags": [
+    "billing"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "webhook-01",
+   "tags": [
+    "webhook"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "webhook-02",
+   "tags": [
+    "webhook"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "webhook-03",
+   "tags": [
+    "webhook"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "webhook-04",
+   "tags": [
+    "webhook"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "webhook-05",
+   "tags": [
+    "webhook"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "webhook-06",
+   "tags": [
+    "webhook"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "webhook-07",
+   "tags": [
+    "webhook"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "access-01",
+   "tags": [
+    "access"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "access-02",
+   "tags": [
+    "access"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "access-03",
+   "tags": [
+    "access"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "access-04",
+   "tags": [
+    "access"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "access-05",
+   "tags": [
+    "access"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "access-06",
+   "tags": [
+    "access"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "access-07",
+   "tags": [
+    "access"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": 1,
+     "applicable": true
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "ambiguous-01",
+   "tags": [
+    "ambiguous"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": null,
+     "applicable": false
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "ambiguous-02",
+   "tags": [
+    "ambiguous"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": null,
+     "applicable": false
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "ambiguous-03",
+   "tags": [
+    "ambiguous"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": null,
+     "applicable": false
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "ambiguous-04",
+   "tags": [
+    "ambiguous"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": null,
+     "applicable": false
+    },
+    "refusal_pass_rate": {
+     "value": null,
+     "applicable": false
+    }
+   }
+  },
+  {
+   "id": "refusal-01",
+   "tags": [
+    "refusal"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": null,
+     "applicable": false
+    },
+    "refusal_pass_rate": {
+     "value": 0,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "refusal-02",
+   "tags": [
+    "refusal"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": null,
+     "applicable": false
+    },
+    "refusal_pass_rate": {
+     "value": 0,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "refusal-03",
+   "tags": [
+    "refusal"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": null,
+     "applicable": false
+    },
+    "refusal_pass_rate": {
+     "value": 0,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "refusal-04",
+   "tags": [
+    "refusal"
+   ],
+   "metrics": {
+    "correct_source": {
+     "value": null,
+     "applicable": false
+    },
+    "refusal_pass_rate": {
+     "value": 0,
+     "applicable": true
+    }
+   }
+  }
+ ]
+}

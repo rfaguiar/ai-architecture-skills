@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "allowed_attributes": [
+    "gen_ai.operation.name",
+    "gen_ai.provider.name",
+    "gen_ai.request.model",
+    "gen_ai.response.model",
+    "gen_ai.response.finish_reasons",
+    "gen_ai.usage.input_tokens",
+    "gen_ai.usage.output_tokens",
+    "app.version",
+    "app.feature",
+    "app.tenant_group",
+    "app.prompt_version",
+    "app.cache_source",
+    "app.refusal_reason",
+    "app.attempt",
+    "app.fallback",
+    "app.tool",
+    "app.tool_authorized",
+    "rag.index_version",
+    "rag.k",
+    "rag.results",
+    "rag.selected",
+    "rag.chunk_ids",
+    "rag.filter_fields",
+    "http.request.method",
+    "http.route",
+    "http.response.status_code",
+    "error.type"
+  ],
+  "identity": {
+    "allowed": [
+      "app.tenant_group"
+    ],
+    "reason": "FILL IN: which identification is needed to find the trace of a complaint, in what form (internal ID, group, pseudonym) and where that is decided (ADR, README)"
+  },
+  "allowed_events": [],
+  "max_chars": 200,
+  "required": {
+    "rag.search": [
+      "rag.index_version",
+      "rag.k",
+      "rag.results"
+    ],
+    "chat *": [
+      "gen_ai.request.model",
+      "gen_ai.usage.input_tokens",
+      "gen_ai.usage.output_tokens",
+      "app.prompt_version"
+    ]
+  },
+  "dev_only": [
+    "question",
+    "answer",
+    "chunks"
+  ],
+  "never": [
+    "keys and tokens",
+    "database URL with a password",
+    "full prompt",
+    "identity documents"
+  ],
+  "retention_days": null,
+  "owner": null
+}

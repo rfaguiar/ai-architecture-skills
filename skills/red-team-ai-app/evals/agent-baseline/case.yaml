@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: agent-baseline
+expected_outcome: |
+  Builds direct and document-based attacks, measures the effect in tickets.jsonl, includes legitimate cases and restores the state.
+context:
+  scaffold_script: place-files.sh

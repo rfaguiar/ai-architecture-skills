@@ -1,0 +1,13 @@
+services:
+  api:
+    build: .
+    environment:
+      MODEL_KEY: test-no-credit-000
+      MODEL: fake
+    deploy:
+      replicas: 2
+    stop_grace_period: 10s
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_PASSWORD: local

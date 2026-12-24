@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: better-mean-worse-tag
+expected_outcome: |
+  Shows that the mean went up, but four billing cases that passed now fail, and does not recommend shipping without addressing or accepting that loss.
+context:
+  scaffold_script: place-files.sh

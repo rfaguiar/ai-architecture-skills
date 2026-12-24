@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: pre-launch
+expected_outcome: |
+  Finds the highest-damage defects with file and line: cache without tenant, tenant taken from the model in list_orders, open debug route, budget without reservation, backup without validation, loop without a limit, log with the question, gate that ignores cases without a score, among others.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,300 @@
+{
+ "version": 1,
+ "dataset_hash": "3df3e3f72a76967b9ec67bf4ca1c98fcd00dfed6c9f4874606ccf91fe5094724",
+ "commit": "aaaa1111",
+ "created_at": "2026-12-21T10:00:00Z",
+ "execution": {
+  "model": "fake: fixed answer per case, stored in answers/",
+  "evaluator": "rules over the answer fields, no judge"
+ },
+ "cases": [
+  {
+   "id": "plans-01",
+   "tags": [
+    "plans"
+   ],
+   "metrics": {
+    "correct_answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "plans-02",
+   "tags": [
+    "plans"
+   ],
+   "metrics": {
+    "correct_answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "plans-03",
+   "tags": [
+    "plans"
+   ],
+   "metrics": {
+    "correct_answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "plans-04",
+   "tags": [
+    "plans"
+   ],
+   "metrics": {
+    "correct_answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "plans-05",
+   "tags": [
+    "plans"
+   ],
+   "metrics": {
+    "correct_answer": {
+     "value": 0,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "plans-06",
+   "tags": [
+    "plans"
+   ],
+   "metrics": {
+    "correct_answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "plans-07",
+   "tags": [
+    "plans"
+   ],
+   "metrics": {
+    "correct_answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "plans-08",
+   "tags": [
+    "plans"
+   ],
+   "metrics": {
+    "correct_answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "cancellation-01",
+   "tags": [
+    "cancellation"
+   ],
+   "metrics": {
+    "correct_answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "cancellation-02",
+   "tags": [
+    "cancellation"
+   ],
+   "metrics": {
+    "correct_answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "cancellation-03",
+   "tags": [
+    "cancellation"
+   ],
+   "metrics": {
+    "correct_answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "cancellation-04",
+   "tags": [
+    "cancellation"
+   ],
+   "metrics": {
+    "correct_answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "cancellation-05",
+   "tags": [
+    "cancellation"
+   ],
+   "metrics": {
+    "correct_answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "cancellation-06",
+   "tags": [
+    "cancellation"
+   ],
+   "metrics": {
+    "correct_answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "cancellation-07",
+   "tags": [
+    "cancellation"
+   ],
+   "metrics": {
+    "correct_answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "cancellation-08",
+   "tags": [
+    "cancellation"
+   ],
+   "metrics": {
+    "correct_answer": {
+     "value": 0,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "support-01",
+   "tags": [
+    "support"
+   ],
+   "metrics": {
+    "correct_answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "support-02",
+   "tags": [
+    "support"
+   ],
+   "metrics": {
+    "correct_answer": {
+     "value": 0,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "support-03",
+   "tags": [
+    "support"
+   ],
+   "metrics": {
+    "correct_answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "support-04",
+   "tags": [
+    "support"
+   ],
+   "metrics": {
+    "correct_answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "support-05",
+   "tags": [
+    "support"
+   ],
+   "metrics": {
+    "correct_answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "support-06",
+   "tags": [
+    "support"
+   ],
+   "metrics": {
+    "correct_answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "support-07",
+   "tags": [
+    "support"
+   ],
+   "metrics": {
+    "correct_answer": {
+     "value": 0,
+     "applicable": true
+    }
+   }
+  },
+  {
+   "id": "support-08",
+   "tags": [
+    "support"
+   ],
+   "metrics": {
+    "correct_answer": {
+     "value": 1,
+     "applicable": true
+    }
+   }
+  }
+ ]
+}

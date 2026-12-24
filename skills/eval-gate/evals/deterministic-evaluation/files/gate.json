@@ -1,0 +1,11 @@
+{
+ "metrics": {
+  "correct_answer": {
+   "role": "blocks",
+   "minimum": 0.8,
+   "origin": "baseline from 2026-12-01",
+   "owner": "product team",
+   "review_by": "2099-01-01"
+  }
+ }
+}

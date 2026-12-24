@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "allowed_attributes": [
+    "app.run_id",
+    "app.result",
+    "app.prompt_version",
+    "customer.account",
+    "enduser.id",
+    "rag.results",
+    "gen_ai.request.model",
+    "gen_ai.usage.output_tokens",
+    "error.type"
+  ],
+  "allowed_events": [],
+  "max_chars": 200,
+  "required": {
+    "generation": [
+      "gen_ai.request.model",
+      "app.prompt_version"
+    ]
+  }
+}
