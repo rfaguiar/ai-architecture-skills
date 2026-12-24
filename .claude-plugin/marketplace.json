@@ -1,0 +1,35 @@
+{
+  "name": "ai-architecture-skills",
+  "owner": {
+    "name": "Rogerio Aguiar"
+  },
+  "metadata": {
+    "description": "Agent skills for architecting production AI systems",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ai-architecture-skills",
+      "description": "LLM call resilience, RAG diagnosis, semantic caching, eval quality gates, agent tool authorization, AI telemetry, red teaming and coupling metrics.",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/rfaguiar/ai-architecture-skills",
+      "skills": [
+        "./skills/audit-ai-telemetry",
+        "./skills/audit-llm-calls",
+        "./skills/authorize-agent-tools",
+        "./skills/calibrate-llm-cache",
+        "./skills/design-ai-feature",
+        "./skills/diagnose-rag",
+        "./skills/eval-gate",
+        "./skills/measure-coupling",
+        "./skills/red-team-ai-app",
+        "./skills/refactor-to-decouple",
+        "./skills/review-ai-architecture",
+        "./skills/test-ai-contracts"
+      ]
+    }
+  ]
+}
