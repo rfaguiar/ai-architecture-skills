@@ -1,0 +1,60 @@
+# Layer 1: deterministic checks on every push and pull request. No model, no secrets, no network beyond setup.
+name: validate
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.11", "3.12", "3.13"]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: bash
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Skill script tests
+        run: |
+          set -e
+          for d in skills/*/scripts skills/*/assets; do
+            if ls "$d"/test_*.py >/dev/null 2>&1; then
+              echo "::group::$d"
+              python -m unittest discover -s "$d" -v
+              echo "::endgroup::"
+            fi
+          done
+      - name: Repository structure
+        run: python tools/validate_repo.py
+      - name: Validator and planted-defect tests
+        run: python -m unittest discover -s tools -v
+
+  listing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+      - name: Every skill is discoverable by the skills CLI
+        run: |
+          expected=$(ls -d skills/*/ | wc -l)
+          out=$(npx -y skills@1.12.2 add . --list 2>&1)
+          echo "$out"
+          echo "$out" | grep -q "Found ${expected} skills"
